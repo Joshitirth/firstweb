@@ -1,0 +1,4 @@
+users.db
+users.db-journal
+users.db-shm
+users.db-wal
